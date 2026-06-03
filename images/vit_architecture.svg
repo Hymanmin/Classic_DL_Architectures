@@ -1,0 +1,12 @@
+<svg width="1500" height="450" viewBox="0 0 1500 450" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1500" height="450" fill="#F8FAFC"/><text x="750" y="56" text-anchor="middle" fill="#0F172A" font-size="30" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-weight="700">ViT：把图像切成 Patch，再按 Token 序列送入 Transformer</text>
+  <g fill="#FFFFFF" stroke="#A855F7" stroke-width="3">
+    <rect x="70" y="160" width="150" height="90" rx="18"/><rect x="300" y="160" width="210" height="90" rx="18"/><rect x="590" y="160" width="210" height="90" rx="18"/><rect x="880" y="160" width="260" height="90" rx="18"/><rect x="1220" y="160" width="180" height="90" rx="18"/>
+  </g>
+  <text x="145" y="212" text-anchor="middle" fill="#6B21A8" font-size="22" font-family="Microsoft YaHei, PingFang SC, sans-serif">输入图像</text>
+  <text x="405" y="198" text-anchor="middle" fill="#6B21A8" font-size="22" font-family="Microsoft YaHei, PingFang SC, sans-serif">Patch 切分</text><text x="405" y="228" text-anchor="middle" fill="#6B21A8" font-size="18" font-family="Microsoft YaHei, PingFang SC, sans-serif">P x P 小块</text>
+  <text x="695" y="198" text-anchor="middle" fill="#6B21A8" font-size="22" font-family="Microsoft YaHei, PingFang SC, sans-serif">Patch Embedding</text><text x="695" y="228" text-anchor="middle" fill="#6B21A8" font-size="18" font-family="Microsoft YaHei, PingFang SC, sans-serif">加位置编码</text>
+  <text x="1010" y="198" text-anchor="middle" fill="#6B21A8" font-size="22" font-family="Microsoft YaHei, PingFang SC, sans-serif">Transformer Encoder</text><text x="1010" y="228" text-anchor="middle" fill="#6B21A8" font-size="18" font-family="Microsoft YaHei, PingFang SC, sans-serif">Self-Attention 建模 Patch 关系</text>
+  <text x="1310" y="212" text-anchor="middle" fill="#6B21A8" font-size="22" font-family="Microsoft YaHei, PingFang SC, sans-serif">分类头 / 下游任务头</text>
+  <path d="M220 205H300M510 205H590M800 205H880M1140 205H1220" stroke="#9333EA" stroke-width="4"/>
+</svg>

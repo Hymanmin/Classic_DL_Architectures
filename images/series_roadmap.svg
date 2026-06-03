@@ -1,0 +1,31 @@
+<svg width="1600" height="980" viewBox="0 0 1600 980" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1600" height="980" fill="#F8FAFC"/>
+  <text x="800" y="70" text-anchor="middle" fill="#0F172A" font-size="34" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-weight="700">经典网络系列总路线</text>
+  <rect x="70" y="120" width="1460" height="240" rx="28" fill="#EFF6FF" stroke="#93C5FD" stroke-width="3"/>
+  <text x="120" y="170" fill="#1D4ED8" font-size="28" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-weight="700">第一部分：卷积网络与视觉基础主线</text>
+  <rect x="110" y="210" width="110" height="64" rx="16" fill="#FFFFFF" stroke="#60A5FA" stroke-width="3"/><text x="165" y="250" text-anchor="middle" fill="#1E3A8A" font-size="24" font-family="Microsoft YaHei, PingFang SC, sans-serif">LeNet</text>
+  <rect x="250" y="210" width="130" height="64" rx="16" fill="#FFFFFF" stroke="#60A5FA" stroke-width="3"/><text x="315" y="250" text-anchor="middle" fill="#1E3A8A" font-size="24" font-family="Microsoft YaHei, PingFang SC, sans-serif">AlexNet</text>
+  <rect x="410" y="210" width="110" height="64" rx="16" fill="#FFFFFF" stroke="#60A5FA" stroke-width="3"/><text x="465" y="250" text-anchor="middle" fill="#1E3A8A" font-size="24" font-family="Microsoft YaHei, PingFang SC, sans-serif">VGG</text>
+  <rect x="550" y="210" width="170" height="64" rx="16" fill="#FFFFFF" stroke="#60A5FA" stroke-width="3"/><text x="635" y="250" text-anchor="middle" fill="#1E3A8A" font-size="24" font-family="Microsoft YaHei, PingFang SC, sans-serif">GoogLeNet</text>
+  <rect x="750" y="210" width="130" height="64" rx="16" fill="#FFFFFF" stroke="#60A5FA" stroke-width="3"/><text x="815" y="250" text-anchor="middle" fill="#1E3A8A" font-size="24" font-family="Microsoft YaHei, PingFang SC, sans-serif">ResNet</text>
+  <rect x="910" y="210" width="150" height="64" rx="16" fill="#FFFFFF" stroke="#60A5FA" stroke-width="3"/><text x="985" y="250" text-anchor="middle" fill="#1E3A8A" font-size="24" font-family="Microsoft YaHei, PingFang SC, sans-serif">DenseNet</text>
+  <rect x="110" y="290" width="100" height="64" rx="16" fill="#FFFFFF" stroke="#60A5FA" stroke-width="3"/><text x="160" y="330" text-anchor="middle" fill="#1E3A8A" font-size="24" font-family="Microsoft YaHei, PingFang SC, sans-serif">FCN</text>
+  <rect x="240" y="290" width="110" height="64" rx="16" fill="#FFFFFF" stroke="#60A5FA" stroke-width="3"/><text x="295" y="330" text-anchor="middle" fill="#1E3A8A" font-size="24" font-family="Microsoft YaHei, PingFang SC, sans-serif">U-Net</text>
+  <rect x="380" y="290" width="170" height="64" rx="16" fill="#FFFFFF" stroke="#60A5FA" stroke-width="3"/><text x="465" y="330" text-anchor="middle" fill="#1E3A8A" font-size="24" font-family="Microsoft YaHei, PingFang SC, sans-serif">R-CNN 家族</text>
+  <rect x="580" y="290" width="110" height="64" rx="16" fill="#FFFFFF" stroke="#60A5FA" stroke-width="3"/><text x="635" y="330" text-anchor="middle" fill="#1E3A8A" font-size="24" font-family="Microsoft YaHei, PingFang SC, sans-serif">YOLO</text>
+  <path d="M220 242H250M380 242H410M520 242H550M720 242H750M880 242H910M210 322H240M350 322H380M550 322H580" stroke="#2563EB" stroke-width="4"/>
+  <rect x="70" y="400" width="1460" height="200" rx="28" fill="#F0FDF4" stroke="#86EFAC" stroke-width="3"/>
+  <text x="120" y="450" fill="#15803D" font-size="28" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-weight="700">第二部分：序列建模与注意力主线</text>
+  <rect x="160" y="500" width="110" height="64" rx="16" fill="#FFFFFF" stroke="#4ADE80" stroke-width="3"/><text x="215" y="540" text-anchor="middle" fill="#166534" font-size="24" font-family="Microsoft YaHei, PingFang SC, sans-serif">RNN</text>
+  <rect x="320" y="500" width="160" height="64" rx="16" fill="#FFFFFF" stroke="#4ADE80" stroke-width="3"/><text x="400" y="540" text-anchor="middle" fill="#166534" font-size="24" font-family="Microsoft YaHei, PingFang SC, sans-serif">LSTM / GRU</text>
+  <rect x="530" y="500" width="230" height="64" rx="16" fill="#FFFFFF" stroke="#4ADE80" stroke-width="3"/><text x="645" y="540" text-anchor="middle" fill="#166534" font-size="24" font-family="Microsoft YaHei, PingFang SC, sans-serif">Seq2Seq + Attention</text>
+  <rect x="810" y="500" width="160" height="64" rx="16" fill="#FFFFFF" stroke="#4ADE80" stroke-width="3"/><text x="890" y="540" text-anchor="middle" fill="#166534" font-size="24" font-family="Microsoft YaHei, PingFang SC, sans-serif">Transformer</text>
+  <path d="M270 532H320M480 532H530M760 532H810" stroke="#16A34A" stroke-width="4"/>
+  <rect x="70" y="640" width="1460" height="220" rx="28" fill="#FFF7ED" stroke="#FDBA74" stroke-width="3"/>
+  <text x="120" y="690" fill="#C2410C" font-size="28" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-weight="700">第三部分：视觉 Transformer 与生成主线</text>
+  <rect x="230" y="740" width="110" height="64" rx="16" fill="#FFFFFF" stroke="#FB923C" stroke-width="3"/><text x="285" y="780" text-anchor="middle" fill="#9A3412" font-size="24" font-family="Microsoft YaHei, PingFang SC, sans-serif">ViT</text>
+  <rect x="410" y="740" width="110" height="64" rx="16" fill="#FFFFFF" stroke="#FB923C" stroke-width="3"/><text x="465" y="780" text-anchor="middle" fill="#9A3412" font-size="24" font-family="Microsoft YaHei, PingFang SC, sans-serif">GAN</text>
+  <rect x="590" y="740" width="200" height="64" rx="16" fill="#FFFFFF" stroke="#FB923C" stroke-width="3"/><text x="690" y="780" text-anchor="middle" fill="#9A3412" font-size="24" font-family="Microsoft YaHei, PingFang SC, sans-serif">WGAN 及改进</text>
+  <rect x="860" y="740" width="150" height="64" rx="16" fill="#FFFFFF" stroke="#FB923C" stroke-width="3"/><text x="935" y="780" text-anchor="middle" fill="#9A3412" font-size="24" font-family="Microsoft YaHei, PingFang SC, sans-serif">Diffusion</text>
+  <path d="M340 772H410M520 772H590M790 772H860" stroke="#EA580C" stroke-width="4"/>
+</svg>

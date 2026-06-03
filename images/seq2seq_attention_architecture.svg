@@ -1,0 +1,16 @@
+<svg width="1500" height="500" viewBox="0 0 1500 500" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1500" height="500" fill="#F8FAFC"/><text x="750" y="56" text-anchor="middle" fill="#0F172A" font-size="30" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-weight="700">Seq2Seq + Attention：解码时动态读取编码器的不同位置</text>
+  <g fill="#FFFFFF" stroke="#22C55E" stroke-width="3">
+    <rect x="100" y="170" width="430" height="160" rx="24"/><rect x="970" y="170" width="430" height="160" rx="24"/>
+  </g>
+  <text x="315" y="210" text-anchor="middle" fill="#166534" font-size="28" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-weight="700">Encoder</text>
+  <text x="315" y="250" text-anchor="middle" fill="#166534" font-size="22" font-family="Microsoft YaHei, PingFang SC, sans-serif">h1  h2  h3 ... hn</text>
+  <text x="315" y="285" text-anchor="middle" fill="#166534" font-size="20" font-family="Microsoft YaHei, PingFang SC, sans-serif">输入序列隐藏状态</text>
+  <text x="1185" y="210" text-anchor="middle" fill="#166534" font-size="28" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-weight="700">Decoder</text>
+  <text x="1185" y="250" text-anchor="middle" fill="#166534" font-size="22" font-family="Microsoft YaHei, PingFang SC, sans-serif">y1  y2  y3 ...</text>
+  <text x="1185" y="285" text-anchor="middle" fill="#166534" font-size="20" font-family="Microsoft YaHei, PingFang SC, sans-serif">逐步生成输出</text>
+  <circle cx="750" cy="250" r="90" fill="#FFFFFF" stroke="#22C55E" stroke-width="3"/>
+  <text x="750" y="236" text-anchor="middle" fill="#166534" font-size="24" font-family="Microsoft YaHei, PingFang SC, sans-serif">Attention</text><text x="750" y="268" text-anchor="middle" fill="#166534" font-size="18" font-family="Microsoft YaHei, PingFang SC, sans-serif">按需读取上下文</text>
+  <path d="M530 250H660M840 250H970" stroke="#16A34A" stroke-width="4"/>
+  <path d="M430 200C560 140 620 150 680 190M430 250C560 250 620 250 660 250M430 300C560 360 620 350 680 310" stroke="#4ADE80" stroke-width="3" stroke-dasharray="10 10"/>
+</svg>

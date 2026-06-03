@@ -1,0 +1,15 @@
+<svg width="1500" height="520" viewBox="0 0 1500 520" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1500" height="520" fill="#F8FAFC"/><text x="750" y="56" text-anchor="middle" fill="#0F172A" font-size="30" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-weight="700">U-Net：编码器提语义，解码器恢复分辨率，跳跃连接找回细节</text>
+  <g fill="#FFFFFF" stroke="#EC4899" stroke-width="3">
+    <rect x="120" y="120" width="140" height="70" rx="16"/><rect x="250" y="210" width="160" height="70" rx="16"/><rect x="400" y="300" width="180" height="70" rx="16"/><rect x="640" y="210" width="180" height="90" rx="18"/><rect x="940" y="300" width="180" height="70" rx="16"/><rect x="1090" y="210" width="160" height="70" rx="16"/><rect x="1240" y="120" width="140" height="70" rx="16"/>
+  </g>
+  <text x="190" y="163" text-anchor="middle" fill="#9D174D" font-size="20" font-family="Microsoft YaHei, PingFang SC, sans-serif">Encoder 1</text>
+  <text x="330" y="253" text-anchor="middle" fill="#9D174D" font-size="20" font-family="Microsoft YaHei, PingFang SC, sans-serif">Encoder 2</text>
+  <text x="490" y="343" text-anchor="middle" fill="#9D174D" font-size="20" font-family="Microsoft YaHei, PingFang SC, sans-serif">Bottleneck</text>
+  <text x="730" y="247" text-anchor="middle" fill="#9D174D" font-size="22" font-family="Microsoft YaHei, PingFang SC, sans-serif">下采样聚合语义</text><text x="730" y="278" text-anchor="middle" fill="#9D174D" font-size="18" font-family="Microsoft YaHei, PingFang SC, sans-serif">信息最抽象</text>
+  <text x="1030" y="343" text-anchor="middle" fill="#9D174D" font-size="20" font-family="Microsoft YaHei, PingFang SC, sans-serif">Decoder 2</text>
+  <text x="1170" y="253" text-anchor="middle" fill="#9D174D" font-size="20" font-family="Microsoft YaHei, PingFang SC, sans-serif">Decoder 1</text>
+  <text x="1310" y="163" text-anchor="middle" fill="#9D174D" font-size="20" font-family="Microsoft YaHei, PingFang SC, sans-serif">输出掩码</text>
+  <path d="M260 155L330 210M410 245L490 300M580 335L730 300M820 255L940 300M1120 335L1170 280M1250 245L1310 190" stroke="#DB2777" stroke-width="4"/>
+  <path d="M260 155H1220M410 245H1090" stroke="#F472B6" stroke-width="4" stroke-dasharray="10 10"/>
+</svg>

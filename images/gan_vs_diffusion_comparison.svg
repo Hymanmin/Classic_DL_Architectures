@@ -1,0 +1,63 @@
+<svg width="1400" height="820" viewBox="0 0 1400 820" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1400" height="820" fill="#f7f6f2"/>
+  <text x="700" y="58" text-anchor="middle" font-size="34" font-weight="700" fill="#1f2937">GAN 与 Diffusion 的生成路径对比</text>
+
+  <rect x="70" y="110" width="580" height="600" rx="28" fill="#ffffff" stroke="#1f2937" stroke-width="3"/>
+  <text x="360" y="154" text-anchor="middle" font-size="28" font-weight="700" fill="#0f172a">GAN</text>
+  <text x="360" y="182" text-anchor="middle" font-size="18" fill="#475569">一步生成，靠判别器博弈逼近真实分布</text>
+
+  <rect x="120" y="250" width="120" height="60" rx="14" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+  <text x="180" y="287" text-anchor="middle" font-size="22" font-weight="600" fill="#1e3a8a">随机噪声 z</text>
+  <rect x="290" y="250" width="140" height="60" rx="14" fill="#fecaca" stroke="#dc2626" stroke-width="2"/>
+  <text x="360" y="287" text-anchor="middle" font-size="22" font-weight="600" fill="#7f1d1d">生成器 G</text>
+  <rect x="480" y="250" width="120" height="60" rx="14" fill="#fde68a" stroke="#d97706" stroke-width="2"/>
+  <text x="540" y="287" text-anchor="middle" font-size="20" font-weight="600" fill="#78350f">生成样本</text>
+
+  <line x1="240" y1="280" x2="290" y2="280" stroke="#334155" stroke-width="4" marker-end="url(#arrowDark5)"/>
+  <line x1="430" y1="280" x2="480" y2="280" stroke="#334155" stroke-width="4" marker-end="url(#arrowDark5)"/>
+
+  <rect x="250" y="390" width="220" height="68" rx="16" fill="#c7d2fe" stroke="#4338ca" stroke-width="2"/>
+  <text x="360" y="421" text-anchor="middle" font-size="22" font-weight="700" fill="#312e81">判别器 D</text>
+  <text x="360" y="447" text-anchor="middle" font-size="18" fill="#312e81">真 / 假博弈监督</text>
+  <line x1="540" y1="310" x2="540" y2="424" stroke="#4338ca" stroke-width="4"/>
+  <line x1="540" y1="424" x2="470" y2="424" stroke="#4338ca" stroke-width="4" marker-end="url(#arrowIndigo5)"/>
+
+  <rect x="120" y="560" width="480" height="80" rx="18" fill="#f8fafc" stroke="#94a3b8" stroke-width="2"/>
+  <text x="360" y="594" text-anchor="middle" font-size="22" font-weight="700" fill="#0f172a">特点</text>
+  <text x="360" y="624" text-anchor="middle" font-size="18" fill="#334155">采样快、细节锐利，但训练容易不稳定并出现 mode collapse</text>
+
+  <rect x="750" y="110" width="580" height="600" rx="28" fill="#ffffff" stroke="#1f2937" stroke-width="3"/>
+  <text x="1040" y="154" text-anchor="middle" font-size="28" font-weight="700" fill="#0f172a">Diffusion</text>
+  <text x="1040" y="182" text-anchor="middle" font-size="18" fill="#475569">逐步加噪，再逐步去噪恢复样本</text>
+
+  <rect x="790" y="250" width="110" height="60" rx="14" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+  <text x="845" y="287" text-anchor="middle" font-size="20" font-weight="600" fill="#1e3a8a">真实样本</text>
+  <rect x="940" y="250" width="110" height="60" rx="14" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+  <text x="995" y="287" text-anchor="middle" font-size="20" font-weight="600" fill="#0f172a">逐步加噪</text>
+  <rect x="1090" y="250" width="110" height="60" rx="14" fill="#c7d2fe" stroke="#4338ca" stroke-width="2"/>
+  <text x="1145" y="287" text-anchor="middle" font-size="20" font-weight="600" fill="#312e81">带噪样本</text>
+
+  <line x1="900" y1="280" x2="940" y2="280" stroke="#334155" stroke-width="4" marker-end="url(#arrowDark5)"/>
+  <line x1="1050" y1="280" x2="1090" y2="280" stroke="#334155" stroke-width="4" marker-end="url(#arrowDark5)"/>
+
+  <rect x="930" y="390" width="230" height="68" rx="16" fill="#fecaca" stroke="#dc2626" stroke-width="2"/>
+  <text x="1045" y="421" text-anchor="middle" font-size="22" font-weight="700" fill="#7f1d1d">去噪器 / UNet</text>
+  <text x="1045" y="447" text-anchor="middle" font-size="18" fill="#7f1d1d">预测噪声并逐步还原</text>
+  <line x1="1145" y1="310" x2="1145" y2="390" stroke="#dc2626" stroke-width="4" marker-end="url(#arrowRed5)"/>
+
+  <rect x="800" y="560" width="480" height="80" rx="18" fill="#f8fafc" stroke="#94a3b8" stroke-width="2"/>
+  <text x="1040" y="594" text-anchor="middle" font-size="22" font-weight="700" fill="#0f172a">特点</text>
+  <text x="1040" y="624" text-anchor="middle" font-size="18" fill="#334155">训练更稳定、模式覆盖更好，但采样通常需要多步迭代</text>
+
+  <defs>
+    <marker id="arrowDark5" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#334155"/>
+    </marker>
+    <marker id="arrowIndigo5" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#4338ca"/>
+    </marker>
+    <marker id="arrowRed5" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/>
+    </marker>
+  </defs>
+</svg>

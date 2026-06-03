@@ -1,0 +1,14 @@
+<svg width="1500" height="500" viewBox="0 0 1500 500" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1500" height="500" fill="#F8FAFC"/><text x="750" y="56" text-anchor="middle" fill="#0F172A" font-size="30" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-weight="700">Transformer：Self-Attention 成为序列建模主干</text>
+  <g fill="#FFFFFF" stroke="#6366F1" stroke-width="3">
+    <rect x="80" y="190" width="180" height="90" rx="18"/><rect x="330" y="190" width="190" height="90" rx="18"/><rect x="590" y="120" width="220" height="80" rx="18"/><rect x="590" y="220" width="220" height="80" rx="18"/><rect x="590" y="320" width="220" height="80" rx="18"/><rect x="980" y="190" width="220" height="90" rx="18"/><rect x="1270" y="190" width="150" height="90" rx="18"/>
+  </g>
+  <text x="170" y="225" text-anchor="middle" fill="#3730A3" font-size="22" font-family="Microsoft YaHei, PingFang SC, sans-serif">Token + 位置编码</text>
+  <text x="425" y="225" text-anchor="middle" fill="#3730A3" font-size="22" font-family="Microsoft YaHei, PingFang SC, sans-serif">线性投影</text>
+  <text x="700" y="168" text-anchor="middle" fill="#3730A3" font-size="20" font-family="Microsoft YaHei, PingFang SC, sans-serif">Multi-Head Attention</text>
+  <text x="700" y="268" text-anchor="middle" fill="#3730A3" font-size="20" font-family="Microsoft YaHei, PingFang SC, sans-serif">Add &amp; Norm</text>
+  <text x="700" y="368" text-anchor="middle" fill="#3730A3" font-size="20" font-family="Microsoft YaHei, PingFang SC, sans-serif">Feed Forward</text>
+  <text x="1090" y="225" text-anchor="middle" fill="#3730A3" font-size="22" font-family="Microsoft YaHei, PingFang SC, sans-serif">堆叠多个 Encoder/Decoder 层</text>
+  <text x="1345" y="225" text-anchor="middle" fill="#3730A3" font-size="22" font-family="Microsoft YaHei, PingFang SC, sans-serif">输出序列</text>
+  <path d="M260 235H330M520 235H590M810 235H980M1200 235H1270" stroke="#4F46E5" stroke-width="4"/>
+</svg>

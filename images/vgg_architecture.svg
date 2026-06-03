@@ -1,0 +1,14 @@
+<svg width="1500" height="430" viewBox="0 0 1500 430" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1500" height="430" fill="#F8FAFC"/><text x="750" y="56" text-anchor="middle" fill="#0F172A" font-size="30" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-weight="700">VGG：用统一的 3x3 block 把网络规整地做深</text>
+  <g fill="#FFFFFF" stroke="#34D399" stroke-width="3">
+    <rect x="70" y="150" width="150" height="90" rx="18"/><rect x="260" y="150" width="150" height="90" rx="18"/><rect x="450" y="150" width="160" height="90" rx="18"/><rect x="650" y="150" width="160" height="90" rx="18"/><rect x="850" y="150" width="160" height="90" rx="18"/><rect x="1050" y="150" width="120" height="90" rx="18"/><rect x="1210" y="150" width="190" height="90" rx="18"/>
+  </g>
+  <text x="145" y="188" text-anchor="middle" fill="#065F46" font-size="22" font-family="Microsoft YaHei, PingFang SC, sans-serif">Block1</text><text x="145" y="220" text-anchor="middle" fill="#065F46" font-size="18" font-family="Microsoft YaHei, PingFang SC, sans-serif">2 x 3x3 Conv</text>
+  <text x="335" y="188" text-anchor="middle" fill="#065F46" font-size="22" font-family="Microsoft YaHei, PingFang SC, sans-serif">Block2</text><text x="335" y="220" text-anchor="middle" fill="#065F46" font-size="18" font-family="Microsoft YaHei, PingFang SC, sans-serif">2 x 3x3 Conv</text>
+  <text x="530" y="188" text-anchor="middle" fill="#065F46" font-size="22" font-family="Microsoft YaHei, PingFang SC, sans-serif">Block3</text><text x="530" y="220" text-anchor="middle" fill="#065F46" font-size="18" font-family="Microsoft YaHei, PingFang SC, sans-serif">3 x 3x3 Conv</text>
+  <text x="730" y="188" text-anchor="middle" fill="#065F46" font-size="22" font-family="Microsoft YaHei, PingFang SC, sans-serif">Block4</text><text x="730" y="220" text-anchor="middle" fill="#065F46" font-size="18" font-family="Microsoft YaHei, PingFang SC, sans-serif">3 x 3x3 Conv</text>
+  <text x="930" y="188" text-anchor="middle" fill="#065F46" font-size="22" font-family="Microsoft YaHei, PingFang SC, sans-serif">Block5</text><text x="930" y="220" text-anchor="middle" fill="#065F46" font-size="18" font-family="Microsoft YaHei, PingFang SC, sans-serif">3 x 3x3 Conv</text>
+  <text x="1110" y="202" text-anchor="middle" fill="#065F46" font-size="22" font-family="Microsoft YaHei, PingFang SC, sans-serif">池化</text>
+  <text x="1305" y="188" text-anchor="middle" fill="#065F46" font-size="22" font-family="Microsoft YaHei, PingFang SC, sans-serif">全连接分类器</text><text x="1305" y="220" text-anchor="middle" fill="#065F46" font-size="18" font-family="Microsoft YaHei, PingFang SC, sans-serif">规则主干网络</text>
+  <path d="M220 195H260M410 195H450M610 195H650M810 195H850M1010 195H1050M1170 195H1210" stroke="#10B981" stroke-width="4"/>
+</svg>

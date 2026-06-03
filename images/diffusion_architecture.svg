@@ -1,0 +1,14 @@
+<svg width="1500" height="500" viewBox="0 0 1500 500" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1500" height="500" fill="#F8FAFC"/><text x="750" y="56" text-anchor="middle" fill="#0F172A" font-size="30" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-weight="700">Diffusion：前向逐步加噪，反向逐步去噪生成样本</text>
+  <g fill="#FFFFFF" stroke="#38BDF8" stroke-width="3">
+    <rect x="90" y="190" width="160" height="90" rx="18"/><rect x="350" y="190" width="180" height="90" rx="18"/><rect x="650" y="190" width="200" height="90" rx="18"/><rect x="1010" y="190" width="200" height="90" rx="18"/><rect x="1290" y="190" width="130" height="90" rx="18"/>
+  </g>
+  <text x="170" y="222" text-anchor="middle" fill="#075985" font-size="22" font-family="Microsoft YaHei, PingFang SC, sans-serif">真实样本 x0</text>
+  <text x="440" y="208" text-anchor="middle" fill="#075985" font-size="22" font-family="Microsoft YaHei, PingFang SC, sans-serif">前向加噪</text><text x="440" y="238" text-anchor="middle" fill="#075985" font-size="18" font-family="Microsoft YaHei, PingFang SC, sans-serif">x0 -> x1 -> ... -> xT</text>
+  <text x="750" y="208" text-anchor="middle" fill="#075985" font-size="22" font-family="Microsoft YaHei, PingFang SC, sans-serif">纯噪声 xT</text><text x="750" y="238" text-anchor="middle" fill="#075985" font-size="18" font-family="Microsoft YaHei, PingFang SC, sans-serif">高斯噪声起点</text>
+  <text x="1110" y="208" text-anchor="middle" fill="#075985" font-size="22" font-family="Microsoft YaHei, PingFang SC, sans-serif">去噪网络</text><text x="1110" y="238" text-anchor="middle" fill="#075985" font-size="18" font-family="Microsoft YaHei, PingFang SC, sans-serif">预测噪声 / 反向采样</text>
+  <text x="1355" y="222" text-anchor="middle" fill="#075985" font-size="22" font-family="Microsoft YaHei, PingFang SC, sans-serif">生成样本</text>
+  <path d="M250 235H350M530 235H650M850 235H1010M1210 235H1290" stroke="#0EA5E9" stroke-width="4"/>
+  <path d="M1290 300C1160 390 920 390 650 300" stroke="#38BDF8" stroke-width="4" stroke-dasharray="10 10"/>
+  <text x="970" y="390" text-anchor="middle" fill="#075985" font-size="20" font-family="Microsoft YaHei, PingFang SC, sans-serif">训练时学习每一步怎样把更脏的样本还原成更干净的样本</text>
+</svg>

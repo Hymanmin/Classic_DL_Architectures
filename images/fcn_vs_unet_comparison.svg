@@ -1,0 +1,76 @@
+<svg width="1400" height="820" viewBox="0 0 1400 820" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1400" height="820" fill="#f7f6f2"/>
+  <text x="700" y="58" text-anchor="middle" font-size="34" font-weight="700" fill="#1f2937">FCN 与 U-Net 的分割路径对比</text>
+
+  <rect x="70" y="100" width="580" height="620" rx="28" fill="#ffffff" stroke="#1f2937" stroke-width="3"/>
+  <text x="360" y="146" text-anchor="middle" font-size="28" font-weight="700" fill="#0f172a">FCN</text>
+  <text x="360" y="176" text-anchor="middle" font-size="18" fill="#475569">核心问题：分类主干如何改造成像素级预测器</text>
+
+  <rect x="120" y="220" width="120" height="60" rx="14" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+  <text x="180" y="258" text-anchor="middle" font-size="22" font-weight="600" fill="#1e3a8a">输入图像</text>
+  <rect x="290" y="220" width="140" height="60" rx="14" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+  <text x="360" y="258" text-anchor="middle" font-size="22" font-weight="600" fill="#0f172a">卷积主干</text>
+  <rect x="480" y="220" width="120" height="60" rx="14" fill="#fde68a" stroke="#d97706" stroke-width="2"/>
+  <text x="540" y="258" text-anchor="middle" font-size="20" font-weight="600" fill="#78350f">1x1 分类映射</text>
+
+  <line x1="240" y1="250" x2="290" y2="250" stroke="#334155" stroke-width="4" marker-end="url(#arrowDark)"/>
+  <line x1="430" y1="250" x2="480" y2="250" stroke="#334155" stroke-width="4" marker-end="url(#arrowDark)"/>
+
+  <rect x="250" y="360" width="220" height="72" rx="16" fill="#c7d2fe" stroke="#4338ca" stroke-width="2"/>
+  <text x="360" y="403" text-anchor="middle" font-size="24" font-weight="700" fill="#312e81">上采样 / 转置卷积</text>
+  <line x1="540" y1="280" x2="540" y2="396" stroke="#4338ca" stroke-width="4"/>
+  <line x1="540" y1="396" x2="470" y2="396" stroke="#4338ca" stroke-width="4" marker-end="url(#arrowIndigo)"/>
+
+  <rect x="240" y="500" width="240" height="72" rx="16" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+  <text x="360" y="543" text-anchor="middle" font-size="24" font-weight="700" fill="#166534">像素级 logits</text>
+  <line x1="360" y1="432" x2="360" y2="500" stroke="#16a34a" stroke-width="4" marker-end="url(#arrowGreen)"/>
+
+  <rect x="120" y="610" width="480" height="74" rx="18" fill="#f8fafc" stroke="#94a3b8" stroke-width="2"/>
+  <text x="360" y="644" text-anchor="middle" font-size="22" font-weight="700" fill="#0f172a">设计重点</text>
+  <text x="360" y="672" text-anchor="middle" font-size="18" fill="#334155">先把分类网络变成全卷积密集预测器，语义强但边界恢复仍偏粗</text>
+
+  <rect x="750" y="100" width="580" height="620" rx="28" fill="#ffffff" stroke="#1f2937" stroke-width="3"/>
+  <text x="1040" y="146" text-anchor="middle" font-size="28" font-weight="700" fill="#0f172a">U-Net</text>
+  <text x="1040" y="176" text-anchor="middle" font-size="18" fill="#475569">核心问题：高层语义与高分辨率边界如何重新对齐</text>
+
+  <rect x="820" y="230" width="120" height="56" rx="14" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+  <text x="880" y="265" text-anchor="middle" font-size="20" font-weight="600" fill="#1e3a8a">编码块 1</text>
+  <rect x="860" y="320" width="120" height="56" rx="14" fill="#bfdbfe" stroke="#2563eb" stroke-width="2"/>
+  <text x="920" y="355" text-anchor="middle" font-size="20" font-weight="600" fill="#1e40af">编码块 2</text>
+  <rect x="920" y="410" width="120" height="56" rx="14" fill="#93c5fd" stroke="#2563eb" stroke-width="2"/>
+  <text x="980" y="445" text-anchor="middle" font-size="20" font-weight="600" fill="#1e3a8a">Bottleneck</text>
+
+  <rect x="1100" y="320" width="120" height="56" rx="14" fill="#fecaca" stroke="#dc2626" stroke-width="2"/>
+  <text x="1160" y="355" text-anchor="middle" font-size="20" font-weight="600" fill="#7f1d1d">解码块 2</text>
+  <rect x="1140" y="230" width="120" height="56" rx="14" fill="#fca5a5" stroke="#dc2626" stroke-width="2"/>
+  <text x="1200" y="265" text-anchor="middle" font-size="20" font-weight="600" fill="#7f1d1d">解码块 1</text>
+
+  <line x1="940" y1="286" x2="905" y2="320" stroke="#334155" stroke-width="4" marker-end="url(#arrowDark)"/>
+  <line x1="980" y1="376" x2="980" y2="410" stroke="#334155" stroke-width="4" marker-end="url(#arrowDark)"/>
+  <line x1="1040" y1="438" x2="1100" y2="376" stroke="#334155" stroke-width="4" marker-end="url(#arrowDark)"/>
+  <line x1="1160" y1="320" x2="1200" y2="286" stroke="#334155" stroke-width="4" marker-end="url(#arrowDark)"/>
+
+  <line x1="940" y1="258" x2="1140" y2="258" stroke="#16a34a" stroke-width="4" stroke-dasharray="10 8"/>
+  <line x1="980" y1="348" x2="1100" y2="348" stroke="#16a34a" stroke-width="4" stroke-dasharray="10 8"/>
+  <text x="1040" y="246" text-anchor="middle" font-size="18" font-weight="600" fill="#166534">高分辨率跳连</text>
+  <text x="1040" y="336" text-anchor="middle" font-size="18" font-weight="600" fill="#166534">语义与细节重新汇合</text>
+
+  <rect x="860" y="500" width="360" height="72" rx="16" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+  <text x="1040" y="543" text-anchor="middle" font-size="24" font-weight="700" fill="#166534">更精细的分割输出</text>
+
+  <rect x="800" y="610" width="480" height="74" rx="18" fill="#f8fafc" stroke="#94a3b8" stroke-width="2"/>
+  <text x="1040" y="644" text-anchor="middle" font-size="22" font-weight="700" fill="#0f172a">设计重点</text>
+  <text x="1040" y="672" text-anchor="middle" font-size="18" fill="#334155">在解码阶段持续接回编码器特征，用跳连保住边界与细结构</text>
+
+  <defs>
+    <marker id="arrowDark" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#334155"/>
+    </marker>
+    <marker id="arrowIndigo" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#4338ca"/>
+    </marker>
+    <marker id="arrowGreen" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#16a34a"/>
+    </marker>
+  </defs>
+</svg>

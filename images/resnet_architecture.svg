@@ -1,0 +1,142 @@
+<svg width="1800" height="820" viewBox="0 0 1800 820" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1800" height="820" fill="#F8FAFC"/>
+
+  <text x="900" y="54" text-anchor="middle" fill="#0F172A" font-size="34" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-weight="700">
+    ResNet 结构图：整体主干与残差块的统一视图
+  </text>
+  <text x="900" y="92" text-anchor="middle" fill="#475569" font-size="18" font-family="Microsoft YaHei, PingFang SC, sans-serif">
+    主干负责逐步提取层次化语义；残差块通过 Shortcut 改写深层优化路径
+  </text>
+
+  <rect x="56" y="136" width="1688" height="222" rx="28" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+  <text x="108" y="178" fill="#0F172A" font-size="26" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-weight="700">
+    1. ResNet 主干（以 ResNet-34/50 的经典分类骨架为例）
+  </text>
+
+  <rect x="96" y="220" width="150" height="86" rx="18" fill="#FFF7ED" stroke="#FB923C" stroke-width="3"/>
+  <text x="171" y="257" text-anchor="middle" fill="#9A3412" font-size="22" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-weight="700">输入图像</text>
+  <text x="171" y="286" text-anchor="middle" fill="#C2410C" font-size="18" font-family="Microsoft YaHei, PingFang SC, sans-serif">224 x 224 x 3</text>
+
+  <rect x="290" y="210" width="230" height="106" rx="20" fill="#EFF6FF" stroke="#60A5FA" stroke-width="3"/>
+  <text x="405" y="248" text-anchor="middle" fill="#1D4ED8" font-size="22" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-weight="700">Stem</text>
+  <text x="405" y="278" text-anchor="middle" fill="#1E40AF" font-size="17" font-family="Microsoft YaHei, PingFang SC, sans-serif">7 x 7 Conv, stride 2</text>
+  <text x="405" y="300" text-anchor="middle" fill="#1E40AF" font-size="17" font-family="Microsoft YaHei, PingFang SC, sans-serif">BN + ReLU + MaxPool</text>
+
+  <rect x="572" y="210" width="210" height="106" rx="20" fill="#ECFDF5" stroke="#34D399" stroke-width="3"/>
+  <text x="677" y="246" text-anchor="middle" fill="#047857" font-size="22" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-weight="700">Stage 2</text>
+  <text x="677" y="275" text-anchor="middle" fill="#065F46" font-size="17" font-family="Microsoft YaHei, PingFang SC, sans-serif">Residual Blocks</text>
+  <text x="677" y="298" text-anchor="middle" fill="#065F46" font-size="17" font-family="Microsoft YaHei, PingFang SC, sans-serif">64 channels</text>
+
+  <rect x="834" y="210" width="210" height="106" rx="20" fill="#ECFDF5" stroke="#34D399" stroke-width="3"/>
+  <text x="939" y="246" text-anchor="middle" fill="#047857" font-size="22" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-weight="700">Stage 3</text>
+  <text x="939" y="275" text-anchor="middle" fill="#065F46" font-size="17" font-family="Microsoft YaHei, PingFang SC, sans-serif">Residual Blocks</text>
+  <text x="939" y="298" text-anchor="middle" fill="#065F46" font-size="17" font-family="Microsoft YaHei, PingFang SC, sans-serif">128 channels / downsample</text>
+
+  <rect x="1096" y="210" width="210" height="106" rx="20" fill="#ECFDF5" stroke="#34D399" stroke-width="3"/>
+  <text x="1201" y="246" text-anchor="middle" fill="#047857" font-size="22" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-weight="700">Stage 4</text>
+  <text x="1201" y="275" text-anchor="middle" fill="#065F46" font-size="17" font-family="Microsoft YaHei, PingFang SC, sans-serif">Residual Blocks</text>
+  <text x="1201" y="298" text-anchor="middle" fill="#065F46" font-size="17" font-family="Microsoft YaHei, PingFang SC, sans-serif">256 channels / downsample</text>
+
+  <rect x="1358" y="210" width="210" height="106" rx="20" fill="#ECFDF5" stroke="#34D399" stroke-width="3"/>
+  <text x="1463" y="246" text-anchor="middle" fill="#047857" font-size="22" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-weight="700">Stage 5</text>
+  <text x="1463" y="275" text-anchor="middle" fill="#065F46" font-size="17" font-family="Microsoft YaHei, PingFang SC, sans-serif">Residual Blocks</text>
+  <text x="1463" y="298" text-anchor="middle" fill="#065F46" font-size="17" font-family="Microsoft YaHei, PingFang SC, sans-serif">512 channels / downsample</text>
+
+  <rect x="1608" y="220" width="96" height="86" rx="18" fill="#F5F3FF" stroke="#A78BFA" stroke-width="3"/>
+  <text x="1656" y="255" text-anchor="middle" fill="#6D28D9" font-size="19" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-weight="700">GAP</text>
+  <text x="1656" y="283" text-anchor="middle" fill="#6D28D9" font-size="18" font-family="Microsoft YaHei, PingFang SC, sans-serif">+ FC</text>
+
+  <path d="M246 263H290" stroke="#64748B" stroke-width="4" stroke-linecap="round"/>
+  <path d="M520 263H572" stroke="#64748B" stroke-width="4" stroke-linecap="round"/>
+  <path d="M782 263H834" stroke="#64748B" stroke-width="4" stroke-linecap="round"/>
+  <path d="M1044 263H1096" stroke="#64748B" stroke-width="4" stroke-linecap="round"/>
+  <path d="M1306 263H1358" stroke="#64748B" stroke-width="4" stroke-linecap="round"/>
+  <path d="M1568 263H1608" stroke="#64748B" stroke-width="4" stroke-linecap="round"/>
+
+  <polygon points="282,255 298,263 282,271" fill="#64748B"/>
+  <polygon points="564,255 580,263 564,271" fill="#64748B"/>
+  <polygon points="826,255 842,263 826,271" fill="#64748B"/>
+  <polygon points="1088,255 1104,263 1088,271" fill="#64748B"/>
+  <polygon points="1350,255 1366,263 1350,271" fill="#64748B"/>
+  <polygon points="1600,255 1616,263 1600,271" fill="#64748B"/>
+
+  <text x="678" y="338" text-anchor="middle" fill="#475569" font-size="16" font-family="Microsoft YaHei, PingFang SC, sans-serif">空间尺寸逐步减小，语义强度逐步增强</text>
+  <text x="1462" y="338" text-anchor="middle" fill="#475569" font-size="16" font-family="Microsoft YaHei, PingFang SC, sans-serif">每个 Stage 内部由多个残差块堆叠组成</text>
+
+  <rect x="56" y="398" width="1080" height="362" rx="28" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+  <text x="108" y="442" fill="#0F172A" font-size="26" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-weight="700">
+    2. 基本残差块（BasicBlock）
+  </text>
+
+  <rect x="118" y="548" width="126" height="84" rx="18" fill="#FFF7ED" stroke="#FB923C" stroke-width="3"/>
+  <text x="181" y="596" text-anchor="middle" fill="#9A3412" font-size="24" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-weight="700">输入 x</text>
+
+  <rect x="332" y="474" width="208" height="84" rx="18" fill="#FEE2E2" stroke="#F87171" stroke-width="3"/>
+  <text x="436" y="509" text-anchor="middle" fill="#991B1B" font-size="22" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-weight="700">3 x 3 Conv</text>
+  <text x="436" y="535" text-anchor="middle" fill="#B91C1C" font-size="17" font-family="Microsoft YaHei, PingFang SC, sans-serif">BN + ReLU</text>
+
+  <rect x="332" y="620" width="208" height="84" rx="18" fill="#FEE2E2" stroke="#F87171" stroke-width="3"/>
+  <text x="436" y="655" text-anchor="middle" fill="#991B1B" font-size="22" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-weight="700">3 x 3 Conv</text>
+  <text x="436" y="681" text-anchor="middle" fill="#B91C1C" font-size="17" font-family="Microsoft YaHei, PingFang SC, sans-serif">BN</text>
+
+  <rect x="700" y="548" width="150" height="84" rx="18" fill="#FEF3C7" stroke="#F59E0B" stroke-width="3"/>
+  <text x="775" y="596" text-anchor="middle" fill="#92400E" font-size="24" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-weight="700">相加</text>
+
+  <rect x="934" y="548" width="138" height="84" rx="18" fill="#E0E7FF" stroke="#818CF8" stroke-width="3"/>
+  <text x="1003" y="585" text-anchor="middle" fill="#3730A3" font-size="21" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-weight="700">ReLU</text>
+  <text x="1003" y="611" text-anchor="middle" fill="#4338CA" font-size="16" font-family="Microsoft YaHei, PingFang SC, sans-serif">输出 y</text>
+
+  <path d="M244 590H332" stroke="#DC2626" stroke-width="4" stroke-linecap="round"/>
+  <path d="M540 516H616V590H700" stroke="#DC2626" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M540 662H616V590H700" stroke="#DC2626" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M850 590H934" stroke="#DC2626" stroke-width="4" stroke-linecap="round"/>
+  <polygon points="324,582 340,590 324,598" fill="#DC2626"/>
+  <polygon points="692,582 708,590 692,598" fill="#DC2626"/>
+  <polygon points="926,582 942,590 926,598" fill="#DC2626"/>
+
+  <path d="M244 590V718H650V618H700" stroke="#0EA5E9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="378" y="748" fill="#0369A1" font-size="20" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-weight="700">Shortcut / Identity Mapping</text>
+  <text x="378" y="774" fill="#0F766E" font-size="16" font-family="Microsoft YaHei, PingFang SC, sans-serif">维度不变时直接传递输入；维度变化时用 1 x 1 Conv 对齐</text>
+
+  <rect x="1186" y="398" width="558" height="384" rx="28" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+  <text x="1238" y="442" fill="#0F172A" font-size="26" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-weight="700">
+    3. 设计要点
+  </text>
+
+  <circle cx="1238" cy="500" r="7" fill="#2563EB"/>
+  <text x="1260" y="503" fill="#1E293B" font-size="19" font-family="Microsoft YaHei, PingFang SC, sans-serif">
+    主分支学习残差 F(x)
+  </text>
+  <text x="1260" y="528" fill="#1E293B" font-size="19" font-family="Microsoft YaHei, PingFang SC, sans-serif">
+    而不是从头学习完整映射 H(x)
+  </text>
+
+  <circle cx="1238" cy="578" r="7" fill="#2563EB"/>
+  <text x="1260" y="581" fill="#1E293B" font-size="19" font-family="Microsoft YaHei, PingFang SC, sans-serif">
+    Shortcut 提供更短的信息流与梯度流路径
+  </text>
+  <text x="1260" y="606" fill="#1E293B" font-size="19" font-family="Microsoft YaHei, PingFang SC, sans-serif">
+    用来缓解深层退化问题
+  </text>
+
+  <circle cx="1238" cy="656" r="7" fill="#2563EB"/>
+  <text x="1260" y="659" fill="#1E293B" font-size="19" font-family="Microsoft YaHei, PingFang SC, sans-serif">
+    下采样时通过 stride 或 1 x 1 projection
+  </text>
+  <text x="1260" y="684" fill="#1E293B" font-size="19" font-family="Microsoft YaHei, PingFang SC, sans-serif">
+    对齐尺寸与通道数
+  </text>
+
+  <circle cx="1238" cy="734" r="7" fill="#2563EB"/>
+  <text x="1260" y="737" fill="#1E293B" font-size="19" font-family="Microsoft YaHei, PingFang SC, sans-serif">
+    经典公式：y = F(x) + x
+  </text>
+  <text x="1260" y="762" fill="#1E293B" font-size="19" font-family="Microsoft YaHei, PingFang SC, sans-serif">
+    重点在优化路径重写，而不只是“多一个加法”
+  </text>
+
+  <rect x="1208" y="748" width="500" height="24" rx="10" fill="#EEF2FF"/>
+  <text x="1458" y="765" text-anchor="middle" fill="#4338CA" font-size="15" font-family="Microsoft YaHei, PingFang SC, sans-serif">
+    ResNet 让“网络更深”从表达设想变成可稳定训练的工程现实
+  </text>
+</svg>

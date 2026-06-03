@@ -1,0 +1,15 @@
+<svg width="1500" height="470" viewBox="0 0 1500 470" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1500" height="470" fill="#F8FAFC"/><text x="750" y="56" text-anchor="middle" fill="#0F172A" font-size="30" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-weight="700">LSTM / GRU：用门控控制记忆的保留、遗忘与更新</text>
+  <rect x="180" y="140" width="450" height="200" rx="24" fill="#FFFFFF" stroke="#10B981" stroke-width="3"/>
+  <rect x="870" y="140" width="450" height="200" rx="24" fill="#FFFFFF" stroke="#10B981" stroke-width="3"/>
+  <text x="405" y="185" text-anchor="middle" fill="#065F46" font-size="28" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-weight="700">LSTM</text>
+  <text x="405" y="225" text-anchor="middle" fill="#065F46" font-size="22" font-family="Microsoft YaHei, PingFang SC, sans-serif">Forget Gate</text>
+  <text x="405" y="255" text-anchor="middle" fill="#065F46" font-size="22" font-family="Microsoft YaHei, PingFang SC, sans-serif">Input Gate</text>
+  <text x="405" y="285" text-anchor="middle" fill="#065F46" font-size="22" font-family="Microsoft YaHei, PingFang SC, sans-serif">Output Gate + Cell State</text>
+  <text x="1095" y="185" text-anchor="middle" fill="#065F46" font-size="28" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-weight="700">GRU</text>
+  <text x="1095" y="235" text-anchor="middle" fill="#065F46" font-size="22" font-family="Microsoft YaHei, PingFang SC, sans-serif">Update Gate</text>
+  <text x="1095" y="265" text-anchor="middle" fill="#065F46" font-size="22" font-family="Microsoft YaHei, PingFang SC, sans-serif">Reset Gate</text>
+  <text x="1095" y="295" text-anchor="middle" fill="#065F46" font-size="22" font-family="Microsoft YaHei, PingFang SC, sans-serif">更紧凑的状态更新</text>
+  <path d="M630 240H870" stroke="#059669" stroke-width="4"/>
+  <text x="750" y="390" text-anchor="middle" fill="#065F46" font-size="22" font-family="Microsoft YaHei, PingFang SC, sans-serif">共同目标：让长期依赖中的信息保留与更新变得可控</text>
+</svg>

@@ -1,0 +1,14 @@
+<svg width="1500" height="420" viewBox="0 0 1500 420" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1500" height="420" fill="#F8FAFC"/><text x="750" y="56" text-anchor="middle" fill="#0F172A" font-size="30" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-weight="700">AlexNet：更深 CNN + ReLU + Dropout + GPU 训练</text>
+  <g fill="#FFFFFF" stroke="#60A5FA" stroke-width="3">
+    <rect x="60" y="150" width="120" height="86" rx="18"/><rect x="230" y="150" width="150" height="86" rx="18"/><rect x="430" y="150" width="110" height="86" rx="18"/><rect x="590" y="150" width="150" height="86" rx="18"/><rect x="790" y="150" width="110" height="86" rx="18"/><rect x="950" y="150" width="240" height="86" rx="18"/><rect x="1240" y="150" width="200" height="86" rx="18"/>
+  </g>
+  <text x="120" y="202" text-anchor="middle" fill="#1E3A8A" font-size="24" font-family="Microsoft YaHei, PingFang SC, sans-serif">输入图像</text>
+  <text x="305" y="190" text-anchor="middle" fill="#1E3A8A" font-size="22" font-family="Microsoft YaHei, PingFang SC, sans-serif">大核卷积</text><text x="305" y="220" text-anchor="middle" fill="#1E3A8A" font-size="20" font-family="Microsoft YaHei, PingFang SC, sans-serif">11x11 + ReLU</text>
+  <text x="485" y="202" text-anchor="middle" fill="#1E3A8A" font-size="22" font-family="Microsoft YaHei, PingFang SC, sans-serif">池化</text>
+  <text x="665" y="190" text-anchor="middle" fill="#1E3A8A" font-size="22" font-family="Microsoft YaHei, PingFang SC, sans-serif">中层卷积</text><text x="665" y="220" text-anchor="middle" fill="#1E3A8A" font-size="20" font-family="Microsoft YaHei, PingFang SC, sans-serif">5x5 + ReLU</text>
+  <text x="845" y="202" text-anchor="middle" fill="#1E3A8A" font-size="22" font-family="Microsoft YaHei, PingFang SC, sans-serif">池化</text>
+  <text x="1070" y="190" text-anchor="middle" fill="#1E3A8A" font-size="22" font-family="Microsoft YaHei, PingFang SC, sans-serif">三层 3x3 卷积</text><text x="1070" y="220" text-anchor="middle" fill="#1E3A8A" font-size="20" font-family="Microsoft YaHei, PingFang SC, sans-serif">更深层级表示</text>
+  <text x="1340" y="190" text-anchor="middle" fill="#1E3A8A" font-size="22" font-family="Microsoft YaHei, PingFang SC, sans-serif">全连接 + Dropout</text><text x="1340" y="220" text-anchor="middle" fill="#1E3A8A" font-size="20" font-family="Microsoft YaHei, PingFang SC, sans-serif">输出 1000 类</text>
+  <path d="M180 193H230M380 193H430M540 193H590M740 193H790M900 193H950M1190 193H1240" stroke="#2563EB" stroke-width="4"/>
+</svg>

@@ -1,0 +1,66 @@
+<svg width="1400" height="820" viewBox="0 0 1400 820" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1400" height="820" fill="#f6f5f1"/>
+  <text x="700" y="58" text-anchor="middle" font-size="34" font-weight="700" fill="#1f2937">R-CNN 家族与 YOLO 的检测路径对比</text>
+
+  <rect x="70" y="110" width="580" height="600" rx="28" fill="#ffffff" stroke="#1f2937" stroke-width="3"/>
+  <text x="360" y="154" text-anchor="middle" font-size="28" font-weight="700" fill="#0f172a">R-CNN / Fast / Faster R-CNN</text>
+  <text x="360" y="182" text-anchor="middle" font-size="18" fill="#475569">两阶段：先候选，再分类回归</text>
+
+  <rect x="120" y="240" width="120" height="58" rx="14" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+  <text x="180" y="276" text-anchor="middle" font-size="20" font-weight="600" fill="#1e3a8a">输入图像</text>
+  <rect x="280" y="240" width="150" height="58" rx="14" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+  <text x="355" y="276" text-anchor="middle" font-size="20" font-weight="600" fill="#0f172a">候选区域 / RPN</text>
+  <rect x="470" y="240" width="120" height="58" rx="14" fill="#fde68a" stroke="#d97706" stroke-width="2"/>
+  <text x="530" y="276" text-anchor="middle" font-size="20" font-weight="600" fill="#78350f">RoI 特征</text>
+
+  <line x1="240" y1="269" x2="280" y2="269" stroke="#334155" stroke-width="4" marker-end="url(#arrowDark2)"/>
+  <line x1="430" y1="269" x2="470" y2="269" stroke="#334155" stroke-width="4" marker-end="url(#arrowDark2)"/>
+
+  <rect x="220" y="380" width="280" height="68" rx="16" fill="#fecaca" stroke="#dc2626" stroke-width="2"/>
+  <text x="360" y="423" text-anchor="middle" font-size="22" font-weight="700" fill="#7f1d1d">分类头 + 框回归头</text>
+  <line x1="530" y1="298" x2="530" y2="414" stroke="#dc2626" stroke-width="4"/>
+  <line x1="530" y1="414" x2="500" y2="414" stroke="#dc2626" stroke-width="4" marker-end="url(#arrowRed2)"/>
+
+  <rect x="180" y="520" width="360" height="74" rx="18" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+  <text x="360" y="550" text-anchor="middle" font-size="24" font-weight="700" fill="#166534">多任务 loss</text>
+  <text x="360" y="578" text-anchor="middle" font-size="18" fill="#166534">分类 + 框回归，围绕候选框训练</text>
+
+  <rect x="120" y="620" width="480" height="56" rx="18" fill="#f8fafc" stroke="#94a3b8" stroke-width="2"/>
+  <text x="360" y="654" text-anchor="middle" font-size="18" fill="#334155">优势：候选筛选精细，定位与分类头更强；代价：流程更重</text>
+
+  <rect x="750" y="110" width="580" height="600" rx="28" fill="#ffffff" stroke="#1f2937" stroke-width="3"/>
+  <text x="1040" y="154" text-anchor="middle" font-size="28" font-weight="700" fill="#0f172a">YOLO</text>
+  <text x="1040" y="182" text-anchor="middle" font-size="18" fill="#475569">单阶段：整图一次前向，直接输出检测结果</text>
+
+  <rect x="820" y="240" width="120" height="58" rx="14" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+  <text x="880" y="276" text-anchor="middle" font-size="20" font-weight="600" fill="#1e3a8a">输入图像</text>
+  <rect x="980" y="240" width="140" height="58" rx="14" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+  <text x="1050" y="276" text-anchor="middle" font-size="20" font-weight="600" fill="#0f172a">共享主干特征</text>
+  <rect x="1160" y="240" width="120" height="58" rx="14" fill="#fde68a" stroke="#d97706" stroke-width="2"/>
+  <text x="1220" y="276" text-anchor="middle" font-size="20" font-weight="600" fill="#78350f">检测头</text>
+
+  <line x1="940" y1="269" x2="980" y2="269" stroke="#334155" stroke-width="4" marker-end="url(#arrowDark2)"/>
+  <line x1="1120" y1="269" x2="1160" y2="269" stroke="#334155" stroke-width="4" marker-end="url(#arrowDark2)"/>
+
+  <rect x="850" y="380" width="380" height="68" rx="16" fill="#fecaca" stroke="#dc2626" stroke-width="2"/>
+  <text x="1040" y="410" text-anchor="middle" font-size="22" font-weight="700" fill="#7f1d1d">框位置 + objectness + 类别</text>
+  <text x="1040" y="438" text-anchor="middle" font-size="18" fill="#7f1d1d">一次输出整张图的密集预测</text>
+  <line x1="1220" y1="298" x2="1220" y2="414" stroke="#dc2626" stroke-width="4"/>
+  <line x1="1220" y1="414" x2="1230" y2="414" stroke="#dc2626" stroke-width="4" marker-end="url(#arrowRed2)"/>
+
+  <rect x="860" y="520" width="360" height="74" rx="18" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+  <text x="1040" y="550" text-anchor="middle" font-size="24" font-weight="700" fill="#166534">统一检测 loss</text>
+  <text x="1040" y="578" text-anchor="middle" font-size="18" fill="#166534">框回归 + 目标存在性 + 类别预测</text>
+
+  <rect x="800" y="620" width="480" height="56" rx="18" fill="#f8fafc" stroke="#94a3b8" stroke-width="2"/>
+  <text x="1040" y="654" text-anchor="middle" font-size="18" fill="#334155">优势：路径短、速度快；代价：训练分配和小目标更敏感</text>
+
+  <defs>
+    <marker id="arrowDark2" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#334155"/>
+    </marker>
+    <marker id="arrowRed2" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/>
+    </marker>
+  </defs>
+</svg>
